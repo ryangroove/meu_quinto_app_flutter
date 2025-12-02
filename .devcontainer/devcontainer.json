@@ -1,0 +1,19 @@
+{
+  "name": "Flutter Firebase",
+  "image": "mcr.microsoft.com/devcontainers/flutter:1-dev",
+  "features": {
+    "ghcr.io/devcontainers/features/firebase-tools:1": {}
+  },
+  "forwardPorts": [3000, 8080, 9099, 5001],
+  "postCreateCommand": "flutter pub get",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dart-code.flutter",
+        "firebase.firebase-snippets",
+        "bradlc.vscode-tailwindcss"
+      ]
+    }
+  },
+  "remoteUser": "vscode"
+}
